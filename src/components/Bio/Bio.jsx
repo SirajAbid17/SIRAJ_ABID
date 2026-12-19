@@ -214,7 +214,7 @@ function Bio() {
               </div>
 
               <h1 className={styles.mainTitle}>
-                <span className={styles.greeting}>👋</span>
+               
                 <span className={styles.titleText}>Hi, I'm</span>
                 <span className={styles.highlight}>Siraj Abid</span>
               </h1>
